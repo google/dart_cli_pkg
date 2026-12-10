@@ -21,7 +21,7 @@ import 'package:grinder/grinder.dart';
 void main(List<String> args) {
   pkg.npmPackageJson.value = {
     "name": "cli-pkg-test",
-    "dependencies": {"immutable": "^4.2.0", "lodash": "^4.17.0"},
+    "dependencies": {"immutable": ">=4.2.0 <6.0.0", "lodash": "^4.17.0"},
   };
   pkg.jsModuleMainLibrary.value = "lib/src/module_main.dart";
   pkg.jsRequires.value = [
